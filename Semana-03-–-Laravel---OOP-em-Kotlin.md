@@ -1,0 +1,53 @@
+# Semana 03 – Laravel e Programação Orientada a Objetos Avançada em Kotlin
+
+🗓️ **Foco da semana: PHP com Laravel (segunda a sexta)**  
+🗓️ **Estudo complementar em Kotlin (fins de semana)**
+
+---
+
+## 📘 PHP (Obrigatório durante a semana)
+
+### Objetivos
+- [x] Instalar Laravel e configurar ambiente local
+- [ ] Estudar estrutura MVC no Laravel
+- [ ] Criar rotas, controllers e views básicas
+- [ ] Trabalhar com Eloquent ORM (modelos e migrations)
+- [ ] Exercício: Criar CRUD básico usando Laravel
+
+### Projeto
+- Criar repositório `api-laravel-simple` com aplicação CRUD
+
+---
+
+## 📗 Kotlin (Estudo complementar no final de semana)
+
+### Objetivos
+- [ ] Aprender OOP avançada: classes abstratas, interfaces, herança múltipla via interfaces
+- [ ] Trabalhar com data classes e funções inline
+- [ ] Exercício: Projetar classes Kotlin usando interfaces e herança
+
+### Projeto
+- Atualizar `kotlin-basics` com exemplos avançados de OOP
+
+---
+
+## 📎 Links úteis
+
+- [Laravel Docs](https://laravel.com/docs/10.x)
+- [Laravel Eloquent ORM](https://laravel.com/docs/10.x/eloquent)
+- [Kotlin Classes e Interfaces](https://kotlinlang.org/docs/interfaces.html)
+- [Programação Orientada a Objetos Kotlin](https://kotlinlang.org/docs/object-oriented-programming.html)
+
+---
+
+## 🧠 Observações e aprendizados
+
+- Registre dúvidas sobre rotas ou Eloquent.
+- Anote dificuldades com herança múltipla em Kotlin.
+
+---
+
+## ✅ Status da Semana
+- [ ] Laravel CRUD implementado
+- [ ] Estudos Kotlin avançados realizados
+- [ ] Projetos atualizados no GitHub
