@@ -1,6 +1,11 @@
 # Semana 01 – Fundamentos Iniciais
 
-## 📘 PHP
+🗓️ **Foco da semana: PHP (segunda a sexta)**  
+🗓️ **Estudo opcional/focado em Kotlin no final de semana (sábado e domingo)**
+
+---
+
+## 📘 PHP (Obrigatório durante a semana)
 
 ### Objetivos
 - [ ] Revisar sintaxe: variáveis, arrays, estruturas de controle
@@ -13,7 +18,7 @@
 
 ---
 
-## 📗 Kotlin
+## 📗 Kotlin (Estudo complementar no final de semana)
 
 ### Objetivos
 - [ ] Instalar Kotlin via SDKMAN ou usar [Playground](https://play.kotlinlang.org/)
@@ -41,6 +46,7 @@
 ---
 
 ## ✅ Status da Semana
-- [ ] Estudos concluídos
+- [ ] Estudos PHP concluídos
+- [ ] Estudos Kotlin realizados no fim de semana
 - [ ] Projetos criados no GitHub
 - [ ] README dos projetos com instruções
