@@ -17,6 +17,7 @@ Este é meu plano de estudos pessoal para me tornar um desenvolvedor fullstack c
 - [[Semana 05 – Testes + Corrotinas]]
 - [[Semana 06 – Livewire + Projeto Android]]
 - [[Semana 07 – Projeto Fullstack]]
+- [[Semana 08 - Projeto Final Fullstack]]
 - [[Resumo Final + Projetos Publicados]]
 
 ---
