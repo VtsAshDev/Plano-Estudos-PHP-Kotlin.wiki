@@ -66,7 +66,7 @@ val nomesUnicos = setOf("Ana", "Carlos", "Ana")
 val contatos = mapOf("Ana" to "9999-1234", "Carlos" to "8888-5678")
 // Chave: "Ana" → Valor: "9999-1234"
 println(contatos["Ana"]) // Saída: 9999-1234
-
+```
 ---
 
 ## ✅ Status da Semana
