@@ -56,13 +56,16 @@
 ```kotlin
 val nomes = listOf("Ana", "Carlos", "Ana")
 // Permite duplicatas e mantém ordem
-
+```
 ### Set
+```kotlin
 val nomesUnicos = setOf("Ana", "Carlos", "Ana")
 // Resultado: ["Ana", "Carlos"]
 // Duplicata é automaticamente ignorada
+```
 
 ### Map
+```kotlin
 val contatos = mapOf("Ana" to "9999-1234", "Carlos" to "8888-5678")
 // Chave: "Ana" → Valor: "9999-1234"
 println(contatos["Ana"]) // Saída: 9999-1234
