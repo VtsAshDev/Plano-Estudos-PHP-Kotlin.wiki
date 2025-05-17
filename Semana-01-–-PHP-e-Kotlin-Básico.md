@@ -21,9 +21,9 @@
 ## 📗 Kotlin (Estudo complementar no final de semana)
 
 ### Objetivos
-- [ ] Instalar Kotlin via SDKMAN ou usar [Playground](https://play.kotlinlang.org/)
-- [ ] Estudar: tipos, `val` vs `var`, operadores, funções
-- [ ] Exercícios: `hello.kt`, `calculadora.kt`, `contador.kt`
+- [x] Instalar Kotlin via SDKMAN ou usar [Playground](https://play.kotlinlang.org/)
+- [x] Estudar: tipos, `val` vs `var`, operadores, funções
+- [ ] Exercícios: `Collections`, `ControlFlow`, `Functions`, `Classes`, `Null Safety`
 
 ### Projeto
 - Criar repositório `kotlin-basics` com os scripts da semana
@@ -41,7 +41,14 @@
 ## 🧠 Observações e aprendizados
 
 - Escreva aqui o que achou difícil, o que foi tranquilo, e o que precisa revisar mais.
-- Ex: “Achei a parte de arrays associativos no PHP meio confusa. Vou revisar depois.”
+
+## ✅ Tabela Comparativa(Kotlin)
+
+| Tipo   | Características                                                                 | Quando usar                                                        |
+|--------|----------------------------------------------------------------------------------|---------------------------------------------------------------------|
+| `List` | ✅ Mantém a ordem<br>✅ Permite elementos repetidos<br>✅ Acesso por índice       | Quando a **ordem importa** (ex: histórico, lista de tarefas)       |
+| `Set`  | ✅ Não permite duplicatas<br>❌ Não tem índice<br>✅ Ordem pode variar            | Quando precisa garantir **unicidade** (ex: e-mails, IDs únicos)    |
+| `Map`  | ✅ Estrutura de **pares chave → valor**<br>✅ Chaves únicas<br>✅ Acesso direto   | Quando precisa associar **um dado a outro** (ex: nome → telefone)  |
 
 ---
 
