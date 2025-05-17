@@ -52,6 +52,23 @@
 
 ---
 
+### List
+```kotlin
+val nomes = listOf("Ana", "Carlos", "Ana")
+// Permite duplicatas e mantém ordem
+
+### Set
+val nomesUnicos = setOf("Ana", "Carlos", "Ana")
+// Resultado: ["Ana", "Carlos"]
+// Duplicata é automaticamente ignorada
+
+### Map
+val contatos = mapOf("Ana" to "9999-1234", "Carlos" to "8888-5678")
+// Chave: "Ana" → Valor: "9999-1234"
+println(contatos["Ana"]) // Saída: 9999-1234
+
+---
+
 ## ✅ Status da Semana
 - [ ] Estudos PHP concluídos
 - [ ] Estudos Kotlin realizados no fim de semana
