@@ -72,6 +72,97 @@ println(contatos["Ana"]) // Saída: 9999-1234
 ```
 ---
 
+
+# 📘 Resumo de Funções em Kotlin
+
+## 🔁 Funções Recursivas
+
+Uma **função recursiva** é uma função que **chama ela mesma** até atingir uma **condição de parada** (caso base). É útil para resolver problemas que podem ser quebrados em partes menores semelhantes.
+
+### ✅ Estrutura típica:
+```kotlin
+fun exemplo(x: Int): Tipo {
+    if (condicaoDeParada) {
+        return resultadoFinal
+    }
+    return chamadaRecursiva(x - 1)
+}
+```
+
+### 📌 Exemplo prático – Fatorial:
+```kotlin
+fun fatorial(n: Int): Int {
+    if (n == 0 || n == 1) return 1
+    return n * fatorial(n - 1)
+}
+```
+
+### ⚠️ Cuidado:
+- Toda função recursiva **deve ter um caso base**.
+- Caso contrário, ocorrerá um **StackOverflowError**.
+
+---
+
+## 🧠 Funções Lambda e Anônimas
+
+### 🔹 Lambda (expressões de função):
+São **funções anônimas** criadas de forma direta, sem `fun`.
+
+### ✅ Sintaxe:
+```kotlin
+val nomeDaFuncao: (TipoParametro) -> TipoRetorno = { parametro -> corpo }
+```
+
+### 📌 Exemplo:
+```kotlin
+val dobro: (Int) -> Int = { x -> x * 2 }
+println(dobro(4)) // 8
+```
+
+### 🌀 Usando em listas:
+```kotlin
+val lista = listOf(1, 2, 3)
+val quadrados = lista.map { it * it }
+```
+
+---
+
+## 🔼 Funções de Alta Ordem (High-Order Functions)
+
+Funções de **alta ordem** recebem outras funções como argumento, ou retornam funções.
+
+### ✅ Sintaxe:
+```kotlin
+fun operar(valor: Int, operacao: (Int) -> Int): Int {
+    return operacao(valor)
+}
+```
+
+### 📌 Exemplo:
+```kotlin
+val triplo = { x: Int -> x * 3 }
+println(operar(10, triplo)) // 30
+```
+
+### 🔁 Exemplos úteis com listas:
+```kotlin
+val lista = listOf(1, 2, 3, 4, 5)
+
+val pares = lista.filter { it % 2 == 0 }     // [2, 4]
+val dobrados = lista.map { it * 2 }          // [2, 4, 6, 8, 10]
+val soma = lista.reduce { acc, n -> acc + n } // 15
+```
+
+---
+
+## ✅ Conclusão
+
+- **Recursão** resolve problemas repetitivos dividindo em partes menores.
+- **Lambda** permite funções rápidas e reutilizáveis.
+- **Alta ordem** permite compor lógica de forma elegante e funcional.
+
+Use essas ferramentas com clareza e responsabilidade, e seu Kotlin vai ficar muito mais poderoso e expressivo!
+
 ## ✅ Status da Semana
 - [ ] Estudos PHP concluídos
 - [ ] Estudos Kotlin realizados no fim de semana
