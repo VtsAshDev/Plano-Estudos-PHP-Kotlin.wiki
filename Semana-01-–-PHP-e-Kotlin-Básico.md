@@ -23,10 +23,10 @@
 ### Objetivos
 - [x] Instalar Kotlin via SDKMAN ou usar [Playground](https://play.kotlinlang.org/)
 - [x] Estudar: tipos, `val` vs `var`, operadores, funções
-- [ ] Exercícios: `Collections`, `ControlFlow`, `Functions`, `Classes`, `Null Safety`
+- [x] Exercícios: `Collections`, `ControlFlow`, `Functions`
 
 ### Projeto
-- Criar repositório `kotlin-basics` com os scripts da semana
+- [kotlin-basics](https://github.com/VitorVts/kotlin-basics)
 
 ---
 
