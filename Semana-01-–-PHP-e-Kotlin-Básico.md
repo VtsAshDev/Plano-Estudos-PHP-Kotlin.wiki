@@ -38,7 +38,7 @@
 
 ---
 
-## 🧠 Observações e aprendizados
+## 🧠 Observações e aprendizados(Kotlin)
 
 - Escreva aqui o que achou difícil, o que foi tranquilo, e o que precisa revisar mais.
 
