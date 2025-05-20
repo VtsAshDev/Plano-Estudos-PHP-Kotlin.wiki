@@ -8,7 +8,7 @@
 ## 📘 PHP (Obrigatório durante a semana)
 
 ### Objetivos
-- [ ] Revisar sintaxe: variáveis, arrays, estruturas de controle
+- [X] Revisar sintaxe: variáveis, arrays, estruturas de controle
 - [ ] Entender funções, escopo, parâmetros padrão
 - [ ] OOP básica: classes, atributos, métodos, construtor
 - [ ] Mini desafio com `array_map` e `foreach`
