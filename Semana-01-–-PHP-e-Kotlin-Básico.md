@@ -9,12 +9,12 @@
 
 ### Objetivos
 - [X] Revisar sintaxe: variáveis, arrays, estruturas de controle
-- [ ] Entender funções, escopo, parâmetros padrão
-- [ ] OOP básica: classes, atributos, métodos, construtor
-- [ ] Mini desafio com `array_map` e `foreach`
+- [X] Entender funções, escopo, parâmetros padrão
+- [X] OOP básica: classes, atributos, métodos, construtor
+- [X] Mini desafio com `array_map` e `foreach`
 
 ### Projeto
-- Criar repositório `php-basics` com scripts e exercícios resolvidos
+- Repositório [php-basics](https://github.com/VitorVts/php-basics) com scripts e exercícios resolvidos
 
 ---
 
