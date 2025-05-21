@@ -164,7 +164,7 @@ val soma = lista.reduce { acc, n -> acc + n } // 15
 Use essas ferramentas com clareza e responsabilidade, e seu Kotlin vai ficar muito mais poderoso e expressivo!
 
 ## ✅ Status da Semana
-- [ ] Estudos PHP concluídos
-- [ ] Estudos Kotlin realizados no fim de semana
-- [ ] Projetos criados no GitHub
-- [ ] README dos projetos com instruções
+- [x] Estudos PHP concluídos
+- [x] Estudos Kotlin realizados no fim de semana
+- [x] Projetos criados no GitHub
+- [x] README dos projetos com instruções
