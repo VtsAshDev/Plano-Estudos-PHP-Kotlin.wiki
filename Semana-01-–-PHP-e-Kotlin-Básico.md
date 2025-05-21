@@ -26,7 +26,7 @@
 - [x] Exercícios: `Collections`, `ControlFlow`, `Functions`
 
 ### Projeto
-- [kotlin-basics](https://github.com/VitorVts/kotlin-basics)
+- Repositório [kotlin-basics](https://github.com/VitorVts/kotlin-basics) com scripts e exercícios resolvidos
 
 ---
 
