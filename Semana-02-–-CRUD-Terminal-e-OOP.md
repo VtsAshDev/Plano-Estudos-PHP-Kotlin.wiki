@@ -67,6 +67,6 @@
 
 ## ✅ Status da Semana
 - [ ] Estudos PHP concluídos
-- [ ] Estudos Kotlin realizados no fim de semana
+- [X] Estudos Kotlin realizados no fim de semana
 - [ ] Projeto CRUD PHP implementado
-- [ ] Projeto CRUD Kotlin implementado
+- [x] Projeto CRUD Kotlin implementado
