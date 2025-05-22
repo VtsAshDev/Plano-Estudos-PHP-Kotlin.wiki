@@ -48,11 +48,11 @@
 
 ## 📌 Links úteis
 
-* [[Manipulação de arquivos em PHP](https://www.php.net/manual/en/book.filesystem.php)](https://www.php.net/manual/en/book.filesystem.php)
-* [[OOP avançada PHP](https://www.php.net/manual/en/language.oop5.php)](https://www.php.net/manual/en/language.oop5.php)
-* [[Kotlin Classes e Objetos](https://kotlinlang.org/docs/classes.html)](https://kotlinlang.org/docs/classes.html)
-* [[Collections em Kotlin](https://kotlinlang.org/docs/collections-overview.html)](https://kotlinlang.org/docs/collections-overview.html)
-* [[Funções de extensão](https://kotlinlang.org/docs/extensions.html)](https://kotlinlang.org/docs/extensions.html)
+* [Manipulação de arquivos em PHP](https://www.php.net/manual/en/book.filesystem.php)
+* [OOP avançada PHP](https://www.php.net/manual/en/language.oop5.php)
+* [Kotlin Classes e Objetos](https://kotlinlang.org/docs/classes.html)
+* [Collections em Kotlin](https://kotlinlang.org/docs/collections-overview.html)
+* [Funções de extensão](https://kotlinlang.org/docs/extensions.html)
 
 ---
 
