@@ -28,7 +28,7 @@
 
 ### 🛠️ Projeto
 
-* Criado repositório `kotlin-basics` com estrutura organizada por semana
+* [kotlin-basics-Semana2](https://github.com/VitorVts/kotlin-basics/tree/main/semana2_POO)
 * Implementado `mini_crud_terminal.kt` com:
 
   * `data class Produto(id, nome, preco)`
