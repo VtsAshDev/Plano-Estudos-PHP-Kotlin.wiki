@@ -8,10 +8,10 @@
 ## 📘 PHP (Obrigatório durante a semana)
 
 ### Objetivos
-- [ ] Entender CRUD (Create, Read, Update, Delete) usando arquivos e arrays
-- [ ] Praticar manipulação de arquivos (`fopen`, `fwrite`, `file_get_contents`)
-- [ ] Aprimorar conceitos de OOP: interfaces, herança, métodos estáticos
-- [ ] Exercício: criar mini aplicação CRUD no terminal
+- [x] Entender CRUD (Create, Read, Update, Delete) usando arquivos e arrays
+- [x] Praticar manipulação de arquivos (`fopen`, `fwrite`, `file_get_contents`)
+- [x] Aprimorar conceitos de OOP: interfaces, herança, métodos estáticos
+- [x] Exercício: criar mini aplicação CRUD no terminal
 
 ### Projeto
 - Incrementar repositório `php-basics` com módulo CRUD terminal
@@ -66,7 +66,7 @@
 * ⚠️ `readLine()` não funciona no playground, só em terminal real (IDE ou CLI)
 
 ## ✅ Status da Semana
-- [ ] Estudos PHP concluídos
+- [x] Estudos PHP concluídos
 - [X] Estudos Kotlin realizados no fim de semana
-- [ ] Projeto CRUD PHP implementado
+- [x] Projeto CRUD PHP implementado
 - [x] Projeto CRUD Kotlin implementado
