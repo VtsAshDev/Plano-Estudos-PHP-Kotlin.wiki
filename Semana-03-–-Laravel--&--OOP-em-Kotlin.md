@@ -22,12 +22,12 @@
 ## 📗 Kotlin (Estudo complementar no final de semana)
 
 ### Objetivos
-- [ ] Aprender OOP avançada: classes abstratas, interfaces, herança múltipla via interfaces
-- [ ] Trabalhar com data classes e funções inline
-- [ ] Exercício: Projetar classes Kotlin usando interfaces e herança
+- [x] Aprender OOP avançada: classes abstratas, interfaces, herança múltipla via interfaces
+- [x] Trabalhar com data classes e funções inline
+- [x] Exercício: Projetar classes Kotlin usando interfaces e herança
 
 ### Projeto
-- Atualizar `kotlin-basics` com exemplos avançados de OOP
+- [KOTLIN BASICS](https://github.com/VitorVts/kotlin-basics) com exemplos avançados de OOP
 
 ---
 
@@ -49,5 +49,5 @@
 
 ## ✅ Status da Semana
 - [ ] Laravel CRUD implementado
-- [ ] Estudos Kotlin avançados realizados
+- [X] Estudos Kotlin avançados realizados
 - [ ] Projetos atualizados no GitHub
