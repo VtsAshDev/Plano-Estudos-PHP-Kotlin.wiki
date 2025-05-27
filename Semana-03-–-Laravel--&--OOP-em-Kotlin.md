@@ -9,13 +9,13 @@
 
 ### Objetivos
 - [x] Instalar Laravel e configurar ambiente local
-- [ ] Estudar estrutura MVC no Laravel
-- [ ] Criar rotas, controllers e views básicas
-- [ ] Trabalhar com Eloquent ORM (modelos e migrations)
-- [ ] Exercício: Criar CRUD básico usando Laravel
+- [x] Estudar estrutura MVC no Laravel
+- [x] Criar rotas, controllers e views básicas
+- [x] Trabalhar com Eloquent ORM (modelos e migrations)
+- [x] Exercício: Criar CRUD básico usando Laravel
 
 ### Projeto
-- Criar repositório `api-laravel-simple` com aplicação CRUD
+- Repositório [api-laravel-simple](https://github.com/VtsAshDev/api-laravel-simple) com aplicação CRUD
 
 ---
 
@@ -48,6 +48,6 @@
 ---
 
 ## ✅ Status da Semana
-- [ ] Laravel CRUD implementado
+- [x] Laravel CRUD implementado
 - [X] Estudos Kotlin avançados realizados
-- [ ] Projetos atualizados no GitHub
+- [x] Projetos atualizados no GitHub
