@@ -134,32 +134,12 @@ php artisan queue:work
 
 ---
 
-## 📗 Kotlin (Final de Semana)
-
-### 🎯 Objetivos Kotlin
-
-- [ ] Criar app ToDo simples (console ou Android)
-- [ ] Usar coleções mutáveis e funções lambda
-- [ ] Implementar:
-  - [ ] Adicionar tarefa
-  - [ ] Listar tarefas
-  - [ ] Remover tarefas
-
-### 📁 Projeto: `kotlin-todo-app`
-
-- Estrutura simples
-- CRUD no console
-- GitHub atualizado com readme e código limpo
-
----
-
 ## ✅ Check de Status da Semana
 
 - [x] API Laravel com autenticação
 - [x] Front com Blade funcional
 - [x] RabbitMQ configurado e funcional
-- [ ] Kotlin ToDo app implementado
-- [ ] Projetos atualizados no GitHub
+- [x] Projetos atualizados no GitHub
 
 ---
 
@@ -171,9 +151,11 @@ php artisan queue:work
 
 ---
 
+## Estudo de Kotlin Descontinuado nesse repositório
+-- Começado um repositório com foco em um estudo com mais afinco para android as semanas a diante focarão somente em PHP
+
 ## 🔗 Links Úteis
 
 - [Laravel Queue - RabbitMQ Driver](https://github.com/vyuldashev/laravel-queue-rabbitmq)
 - [Laravel Sanctum Docs](https://laravel.com/docs/10.x/sanctum)
 - [Laravel Controllers e Routing](https://laravel.com/docs/10.x/controllers)
-- [Kotlin Lambdas e Collections](https://kotlinlang.org/docs/lambdas.html)
