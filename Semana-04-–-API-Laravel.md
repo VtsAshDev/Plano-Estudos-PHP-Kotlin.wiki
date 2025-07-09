@@ -1,4 +1,4 @@
-# 📅 Semana 04 – Laravel + Kotlin + RabbitMQ
+# 📅 Semana 04 – Laravel + RabbitMQ
 
 ## 🎯 Objetivo Geral
 Criar uma **API REST completa com Laravel**, com **autenticação (Sanctum)**, **front-end com Blade**, e integração com **RabbitMQ para notificações assíncronas**.  
